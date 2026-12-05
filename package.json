@@ -1,6 +1,6 @@
 {
   "name": "tlscheck",
-  "version": "0.3.1",
+  "version": "0.3.3",
   "description": "TLS/SSL Certificate Checker - Chrome/Browser Extension + API",
   "license": "AGPL-3.0",
   "repository": "github:secanis/tlscheck",
@@ -32,7 +32,7 @@
     "dev": "tsx --env-file=.env.development --watch api/index.ts",
     "start:api": "node dist/api/index.js"
   },
-"dependencies": {
+  "dependencies": {
     "@fastify/cors": "^11.3.0",
     "@fastify/swagger": "^9.8.1",
     "@fastify/swagger-ui": "^6.1.1",
